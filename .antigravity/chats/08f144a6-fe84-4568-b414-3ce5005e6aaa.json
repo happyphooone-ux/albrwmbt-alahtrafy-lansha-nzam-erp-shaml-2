@@ -28,6 +28,30 @@
       "created_at": "2026-12-23T02:17:53.006Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "f711d58a-97e9-4f68-8db5-e1e40adda726",
+      "role": "user",
+      "content": "complete",
+      "status": "pending",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-23T02:20:55.538Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "6890bfb3-b098-4e10-8003-5f27fe229be5",
+      "role": "agent",
+      "content": "Your weekly Google allowance for this model is used up.\nIt comes back in about 4 days.\nTwo ways to keep going now:\n- Pick another model in the app — each family has its own allowance, and the picker shows what's left.\n- Get more from Google: https://antigravity.google/g1-upgrade",
+      "status": "completed",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "f711d58a-97e9-4f68-8db5-e1e40adda726",
+      "created_at": "2026-12-23T02:20:55.550Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
